@@ -2,7 +2,7 @@
 set -eu
 
 archive_url='https://raw.githubusercontent.com/ShengwenXu/opencode-skills-collection/main/skills.zip'
-expected_sha256='5be4e6ae10e1739dd6529eac138faf6ee637e236a23a343523b5ad9dff368a1a'
+expected_sha256='4a3148dd2025012264ccfb701ea4179c7458525d88543bb2e97229b92969f63c'
 skills_root="${XDG_CONFIG_HOME:-$HOME/.config}/opencode/skills"
 work_dir="$(mktemp -d "${TMPDIR:-/tmp}/opencode-skills.XXXXXX")"
 trap 'rm -rf "$work_dir"' EXIT

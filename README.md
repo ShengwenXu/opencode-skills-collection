@@ -19,6 +19,7 @@ irm https://raw.githubusercontent.com/ShengwenXu/opencode-skills-collection/main
 | Skill | 中文 | English |
 |---|---|---|
 | `research-lookup` | 通过配置的检索后端查找科研信息、学术论文和相关证据，并支持快速查询与深入研究。 | Use configured search backends to find research information, papers, and evidence through quick searches or deeper investigation. |
+| `paper-search` | 使用 paper-search 命令检索学术论文、核验 DOI/PMID、查询期刊影响因子与分区、获取引文与全文片段、下载全文附件并保存到 Zotero。 | Use the paper-search CLI to search literature, verify DOIs/PMIDs, check journal impact factors and quartiles, fetch citations and snippets, download full texts, and save to Zotero. |
 | `citation-management` | 检索学术文献，核验 DOI 与参考文献元数据，并生成规范的 BibTeX 条目。 | Find scholarly literature, verify DOIs and reference metadata, and generate correctly formatted BibTeX entries. |
 | `literature-review` | 组织跨数据库的系统性文献检索与研究综合，生成带经核验引用的综述文档。 | Organize systematic searches across academic databases and synthesize research with verified references. |
 | `scientific-brainstorming` | 探索研究选题、跨学科联系和知识空白，讨论研究假设与可行方向。 | Explore research questions, interdisciplinary connections, knowledge gaps, and feasible directions for new studies. |
@@ -62,7 +63,17 @@ irm https://raw.githubusercontent.com/ShengwenXu/opencode-skills-collection/main
 | `ruler-progress-render` | 生成尺子进度条动画，并渲染为视频。 | Generate ruler-style progress animations and render them as video. |
 | `threejs-earth-render` | 使用 Three.js 地球项目制作三维航线与城市转场动画，支持 GIF、MP4 和 PNG 序列导出。 | Create 3D globe routes and city transitions with Three.js, exporting GIF, MP4, or PNG sequences. |
 | `wechat-2d-render` | 制作微信聊天界面的二维动画，支持视频消息气泡及透明背景视频导出。 | Render 2D WeChat-style conversation animations, including video-message bubbles and transparent backgrounds. |
+| `antislop` | AI 编程与设计核心过滤规则，用于避免模板化与低质量的通用 AI 输出风格。 | Core anti-slop filter rules for AI coding and design agents to prevent generic, template-like output. |
+| `antislop-code` | 代码注释清理规则，删除模板化无价值的 AI 注释并保留关键解释，不改动代码逻辑。 | Code comment hygiene rules that remove generic AI-generated comments while preserving valuable context without altering code. |
+| `antislop-copywriting` | 文案与正文写作规范，优化标题、语气、行动号召并消除常见 AI 腔表达。 | Copywriting and prose guidelines for headlines, tone, calls to action, and eliminating common AI writing patterns. |
+| `antislop-human` | 面向真实用户的无障碍与人机交互规范，涵盖色彩对比度检查、键盘导航、焦点状态与交互反馈。 | Accessibility and human-centered UI guidelines covering contrast checking, keyboard navigation, focus states, and interaction affordances. |
+| `antislop-layoutmobile` | 移动端与响应式布局规范，处理手机到桌面的栅格重排、溢出控制与触控点击区域。 | Responsive and mobile layout guidelines for cross-screen grid reflow, overflow prevention, and touch tap targets. |
+| `antislop-pixel` | 1:1 复刻参考网页界面，或从截图、在线链接与录屏中提取量化的设计系统规范（design.md）。 | Reproduce reference web UIs 1:1 or extract measured design system specs (design.md) from screenshots, live URLs, or screen recordings. |
+| `antislop-ui` | 界面与视觉设计规范，涵盖色彩系统、布局、组件细节、动效与页面性能。 | UI and visual design rules covering color, layout, components, motion, and page performance. |
+| `apple-design` | 将 Apple 界面设计与物理流体动效原则引入 Web 开发，涵盖手势交互、弹簧动画、材质层次、排版与减弱动态效果。 | Apply Apple interface design and physical fluid motion principles to the web, including gestures, spring animations, translucent depth, typography, and reduced motion. |
+| `hallmark` | 面向新建网站与页面的高完成度视觉设计技能，支持从零设计、页面重设计与设计审查。 | Design skill for building polished, intentionally crafted new websites and pages, supporting fresh design, redesign, and audits. |
 | `ego-browser` | 通过 Ego Lite 操作浏览器，完成网页访问、点击、表单填写、截图、信息提取和网页应用测试。 | Operate Ego Lite to navigate websites, fill forms, capture screenshots, extract information, and test web applications. |
+| `weread-skills` | 微信读书助手，支持搜索书籍、管理书架、查看笔记与划线、浏览书评、统计阅读数据及发现好书。 | WeRead assistant for searching books, managing shelves, viewing notes and highlights, reading reviews, tracking reading stats, and discovering recommendations. |
 | `paseo` | 管理 Paseo 的主机、项目、工作区、Agent、脚本、定时任务和心跳任务。 | Manage Paseo hosts, projects, workspaces, agents, scripts, schedules, and heartbeat tasks. |
 | `paseo-advisor` | 启动一个顾问 Agent，为当前任务提供第二意见。 | Ask a separate advisor agent for a second opinion on the current task. |
 | `paseo-committee` | 组织两个 Agent 分析复杂问题、查找根因并制定行动方案。 | Bring together two agents to investigate difficult problems, identify causes, and develop an action plan. |

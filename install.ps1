@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 $ArchiveUrl = 'https://raw.githubusercontent.com/ShengwenXu/opencode-skills-collection/main/skills.zip'
-$ExpectedHash = '5be4e6ae10e1739dd6529eac138faf6ee637e236a23a343523b5ad9dff368a1a'
+$ExpectedHash = '4a3148dd2025012264ccfb701ea4179c7458525d88543bb2e97229b92969f63c'
 if ($env:XDG_CONFIG_HOME) {
     $ConfigRoot = $env:XDG_CONFIG_HOME
 } else {
